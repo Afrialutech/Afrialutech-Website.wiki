@@ -1,0 +1,2 @@
+Welcome to the Afrialutech-Website wiki!
+This wiki serves as a central repository for all information related to the development, testing, and deployment of the AfriAluTech website. Whether you're a developer, tester, or contributor, this wiki contains essential resources to help you navigate the project effectively.
